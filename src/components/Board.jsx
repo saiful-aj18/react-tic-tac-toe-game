@@ -39,7 +39,7 @@ const Board = () => {
   console.log(xIsNext)
 
   return (
-    <div className='max-w-300 mx-auto p-20'>
+    <div className='max-w-300 mx-auto mr-4 p-20'>
       <div className='mb-4 text-lg font-bold text-cyan-400'>
         {status}
       </div>
